@@ -1,0 +1,299 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* Global Variables (CSS Variables) */
+:root {
+    --primary-font: "DM Sans", sans-serif;
+    --primary-white: #FFF;
+    --primary-color: #43c3D1;
+    --primary-black: #061123;
+    --secondary-color: #0284FF;
+    --tertiary-color: #2F4858;
+}
+
+.bg-second{
+    background-color:#f8f8f8;
+}
+body {
+    font-family: var(--primary-font);
+    font-size: 1em;
+    color: var(--primary-black);
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+h4 {
+    font-size: 1em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-black);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+    padding:10px 15px;
+    
+}
+.navbar-expand-lg .navbar-nav .nav-link:nth-child(1){
+    color: var(--primary-color);
+    
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover{
+    color: var(--primary-color);
+   
+}
+.icongroup{
+    display: flex
+;
+    gap: 25px;
+    margin-left: 10px;
+}
+.primary-text {
+    color: var(--primary-color);
+}
+
+.secondary-text {
+    color: var(--secondary-color);
+}
+
+ul {
+    padding-left: 0;
+}
+
+ul li {
+    list-style: none;
+}
+
+
+
+.btn-size {
+    background-color: rgba(6, 17, 35, 0.03);
+    border-color: rgba(6, 17, 35, 0.05);
+    padding: 7px 15px;
+}
+
+
+
+.btn-size.active {
+    border-color: rgba(6, 17, 35, 0.20);
+}
+
+.btn-size:hover {
+    border-color: rgba(6, 17, 35, 0.20);
+    color: var(--primary-black);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 7px 25px;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-black);
+    border-color: var(--primary-black);
+    color: var(--primary-white);
+}
+
+.btn-secondary {
+    background-color: var(--primary-black);
+    border-color: var(--primary-black);
+    color: var(--primary-white);
+    padding: 7px;
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--primary-white);
+}
+
+.topbar{
+    padding:10px 0;
+}
+
+/* // home banner css code start here */
+
+section.hero-banner {
+    position: relative;
+}
+
+section.hero-banner .swiper-slide .content{
+    height:600px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.ptb-70{
+    padding:70px 0;
+}
+
+/*  */
+
+/* product listing css code start here */
+
+.product-list {
+    padding: 20px;
+    border-radius: 7px;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, .16), 0 4px 5px 0 rgba(0, 0, 0, .05), 0 1px 10px 0 rgba(0, 0, 0, .08);
+    margin-bottom: 20px;
+}
+
+.product-list img{
+    height:auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.product-list .product-list-content {
+    padding-top:10px;
+}
+
+.product-list .product-price{
+ display: flex;
+ gap: 0px;
+}
+
+.product-list .product-price .price-old {
+    color: #999;
+    padding-left: 5px;
+    font-weight: 300;
+}
+
+.product-list .product-price .price-new{
+    color:var(--primary-color);
+
+}
+.section-content{
+    margin-top:10px
+}
+
+
+/* footer css code start here */
+
+.footer-top{
+    padding:50px 0;
+    background-color:var(--primary-black);
+}
+.footer-top img{
+    max-width: 200px;
+}
+.mb-30{
+margin-bottom:30x;
+}
+
+.footer-top{
+
+    a,p{
+        color:#fff
+    }
+}
+
+h4.footer-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #54e6e3;
+}
+
+.footer-top ul li{
+
+    margin-bottom: 7px;
+}
+
+.ptb-30{
+    padding:30px 0;
+}
+
+.ptb-20{
+    padding:20px 0;
+}
+
+
+.breadcrumb{
+    margin-bottom:0;
+}
+/* shop page css code start here */
+
+
+/* product details page css code start here */
+.product-details .mySwiper .swiper-slide{
+    height: auto !important;
+}
+.product-details .mySwiper .swiper-slide img{
+    height: auto !important;
+    
+}
+
+.rating-parent svg{
+    width: 24px;
+    height: 24px;
+}
+
+.product-pricing-section h3 {
+
+    font-size: 20px;
+    margin-top:10px;
+} 
+.product-pricing-section h3 del{
+    color: #999;
+    padding-left: 5px;
+    font-weight: 300;
+}
+.productshortdescription{
+    margin-top: 10px;
+    color:var(--tertiary-color);
+    line-height: 28px;
+    text-transform: capitalize;
+}
+
+.smallheading{
+    font-size: 20px;
+}
+
+.akutabbox .nav-tabs .nav-item.show .nav-link,  .akutabbox .nav-tabs .nav-link.active {
+
+    color: #43c3d1;
+}
+
+
+
+/* product details page css code end here */
+
+
+/* dashboard css code start here */
+
+.sidebar{
+    padding:15px 20px;
+}
+
+.sidebar ul li {
+
+    border-bottom:1px solid #eee;
+    padding:10px;
+}
+
+.logoutBtn{
+    cursor: pointer;
+}
+
+img.shortimg {
+    width: 80px;
+    height: 80px;
+}
+

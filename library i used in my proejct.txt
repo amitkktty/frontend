@@ -1,0 +1,14 @@
+AOS used
+
+npm install aos
+
+
+// product details rating i used "react-simple-star-rating"
+
+
+// react hook form to validate form 
+
+npm install react-hook-form
+
+
+
